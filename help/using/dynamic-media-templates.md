@@ -13,10 +13,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b4d4525733ecb7beeec9babd93b479a89760e820
+source-git-commit: b5ebc3c612508f55870311158a03048fb7390404
 workflow-type: tm+mt
-source-wordcount: '3017'
-ht-degree: 99%
+source-wordcount: '3023'
+ht-degree: 98%
 ---
 # Dynamic Media テンプレート{#dynamic-media-templates}
 
@@ -27,7 +27,7 @@ ht-degree: 99%
 >id="assets_dm_templates"
 >title="Dynamic Media テンプレートの管理"
 >abstract="使いやすい WYSIWYG インターフェイスを使用すると、画像やテキストのバナーをその場で作成およびパーソナライズし、Dynamic Media URL をファーストパーティまたはサードパーティのアプリケーションに埋め込むことで、非常に魅力的なエクスペリエンスを実現できます。 お試しください。"
->additional-url="https://images-tv.adobe.com/mpcv3/4477/b74738ca-888c-4a37-9a9e-14fabd68ee45_1738206841.854x480at800_h264.mp4" text="ビデオを観る"
+>additional-url="https://images-tv.adobe.com/mpcv3/4477/3510395/83ae6547-4e15-42b2-8ded-5e85c06d399f/f729d5d8-8155-4beb-9355-1dba9ebb20b2_1796893371.854x480at800_h264.mp4" text="ビデオを観る"
 
 WYSIWYG テンプレートエディターを使用して Dynamic Media テンプレートを作成し、複数の画像とテキストレイヤーを含めてバナーやチラシをすばやく作成し、ダウンストリームアプリケーションで使用します。 また、テンプレートに含まれる画像やテキストレイヤーにパラメーターを追加し、[Dynamic Media URL](https://experienceleague.adobe.com/ja/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) を使用して、これらのレイヤーの値をリアルタイムで更新することもできます。
 
@@ -54,7 +54,7 @@ Dynamic Media テンプレートの主なメリットには、次のようなも
 
 ## 始める前に{#prerequisites-for-dynamic-media-wysiwyg-template}
 
-Dynamic Media テンプレートを作成するには、次の操作が必要です。
+Dynamic Media テンプレートを作成するには、次のものが必要です。
 
 1. Dynamic Media にアクセスします。
 1. [AEM Assets インスタンスで使用可能な画像を Dynamic Media と同期して、テンプレートの作成に使用します](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/assets/dynamicmedia/config-dm)。
@@ -116,7 +116,7 @@ DM テンプレートを作成するには、次の手順に従います。
 
 キャンバスに画像を追加するには、次の手順を実行します。
 
-1. 「![バナーをすぐに作成](/help/using/assets/add-image.svg)」をクリックして、[アセットセレクター](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/assets/manage/asset-selector/overview-asset-selector)パネルを表示します。 パネルには、Dynamic Media に同期される AEM Assets インスタンス内の画像が表示されます。
+1. 「![バナーをすぐに作成](/help/using/assets/add-image.svg)」をクリックして、[アセットセレクター](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/assets/manage/asset-selector/overview-asset-selector)パネルを表示します。 パネルには、Dynamic Media に同期された AEM Assets インスタンス内の画像が表示されます。
 1. パネルを参照するか、検索バーでキーワードを使用して、特定の画像を見つけます。
 1. 画像をキャンバス上にドラッグ＆ドロップして使用します。 キャンバス上のレイヤーのサイズ変更や再配置について詳しくは、[**[!UICONTROL プロパティパネル]**](#reposition-resize-delete-a-layer)を参照してください。
    ![数秒以内にバナーを作成](/help/using/assets/add-image-to-canvas.png)
@@ -184,7 +184,7 @@ DM テンプレートを作成するには、次の手順に従います。
 
 1. 「![即時コンテンツ作成](/help/using/assets/show-layers-list.svg)」をクリックし、レイヤーを選択して「**[!UICONTROL パラメーター]**」をクリックします。 **[!UICONTROL パラメーター]**&#x200B;パネルが表示されます。
 1. **[!UICONTROL パラメーターを含める]**&#x200B;を切り替えて、プロパティをパラメーター化します。 パラメーター化後のプロパティの動作について詳しくは、[こちら](#parameterisation-options-or-allowed-parameters)を参照してください。
-1. **オプション：**&#x200B;パラメーター名を変更します。 パラメーター名には、レイヤー名の後に接尾辞が続きます。 選択したレイヤーでは、そのすべてのパラメーター化されたプロパティは同じレイヤー名を共有し、その後に様々な接尾辞が続きます。 セマンティックの命名規則に従ってレイヤー名を変更すると、URL にパラメーターを含める際に、パラメーター名自体がレイヤーのコンテンツや目的についての説明となります。
+1. **オプション：**&#x200B;パラメーター名を変更します。 パラメーター名には、レイヤー名の後に接尾辞が続きます。 選択したレイヤーでは、パラメーター化されたすべてのプロパティで、同じレイヤー名の後に異なる接尾辞が続きます。 セマンティックの命名規則に従ってレイヤー名を変更すると、URL にパラメーターを含める際に、パラメーター名自体がレイヤーのコンテンツや目的についての説明となります。
 1. 「**[!UICONTROL 保存]**」をクリックします。
    ![即時コンテンツ制作](/help/using/assets/parameterise-a-layer.png)
    画像とテキストレイヤーのパラメーターパネルを切り替えるには、キャンバス上でレイヤーを選択し、「**[!UICONTROL パラメーター]**」をクリックします。
@@ -213,7 +213,7 @@ URL のパラメーター値を更新して、URL からテキスト、フォン
 
 ### レイヤーをグループ化して同時に表示をコントロール{#group-layers}
 
-テンプレートの柔軟性を維持するもう 1 つの方法は、単一のパラメーター名を使用して複数のレイヤーを制御することです。 この戦略は、表示（レイヤーを非表示または表示）パラメーターで、単一のテンプレートからデザインまたはグラフィックを更新する場合に役立ちます。
+テンプレートの柔軟性を維持するもう 1 つの方法は、単一のパラメーター名を使用して複数のレイヤーを制御することです。 この戦略は、可視性（レイヤーを非表示または表示）パラメーターで、単一のテンプレートからデザインまたはグラフィックを更新する場合に役立ちます。
 
 複数のレイヤーの非表示パラメーター（![高速コンテンツ作成](/help/using/assets/Visibility-icon.svg)）に同じ名前を割り当て、同時に非表示または表示できるようにするには、次の手順に従います。
 
@@ -269,8 +269,8 @@ URL 内でパラメーターを直接編集するのは面倒な場合があり�
 1. Cmd + F キー（Mac）または Ctrl + F キー（Windows）を使用して、パラメーター値を見つけて編集します。 例：
    * 画像レイヤーの画像パスを置き換えます。
    * レイヤーの寸法と位置を調整します（[パラメーター化](#parameterise-a-layer)されている場合）。
-   * テキストレイヤーのテキスト、フォント、カラー、サイズ、位置を編集します。
-   * 表示値を 0 と 1 の間で変更します。
+   * テキストレイヤーのテキスト、フォント、カラー、サイズ、または配置を編集します。
+   * 可視性の値を 0 と 1 の間で変更します。
 
 この更新された URL をブラウザーにペーストして、変更を表示します。
 
@@ -287,7 +287,7 @@ URL 内でパラメーターを直接編集するのは面倒な場合があり�
 
 * 動的更新用にパラメーター化された画像レイヤーを含むテンプレートを作成したら、今後の更新を予定している画像がパラメーター化された画像と同じ寸法を共有していることを確認します。 これにより、画像がオーバーフローしたり、空のスペースが残ったりすることなく、レイヤー内に完全に収まります。 現在、テンプレートは、画像をレイヤーに収める自動寸法調整をサポートしていません。
 * テキストレイヤーでは、部分文字列はサポートされません。 ユーザーは、テキストレイヤーの部分文字列に異なるフォントプロパティを適用できません。
-* 現在、Dynamic Media テンプレートでは複数の Dynamic Media 会社のサポートを使用できません。
+* 現在、Dynamic Media テンプレートでは複数の Dynamic Media 会社のサポートは利用できません。
 * コピーまたは移動の場合、宛先セレクターにはすべてのフォルダー（Dynamic Media 以外の同期フォルダーを含む）が表示されます。 また、現在、Dynamic Media テンプレートアセットは表示されません（これらは両方とも宛先セレクターの制限です）。
 * 「アセット」セクションからのフォルダーに対する更新操作（公開や削除など）は、そのフォルダー内で使用可能な Dynamic Media テンプレートに影響を与えます。
 * ごみ箱は、Dynamic Media テンプレートでは機能しません。 アセットをごみ箱に移動してから復元すると、アセットは AEM では復元されますが、Dynamic Media では復元されません。 Dynamic Media テンプレートも同様です。
